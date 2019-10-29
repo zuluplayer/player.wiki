@@ -1,0 +1,1 @@
+You can find the documentation [here](https://github.com/codeecke/generic-player/blob/master/docs/index.md).
