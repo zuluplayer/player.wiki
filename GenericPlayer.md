@@ -1,5 +1,3 @@
-# GenericPlayer
-
 ## properties
 
 ### autosize
