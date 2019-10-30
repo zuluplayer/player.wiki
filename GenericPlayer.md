@@ -2,7 +2,7 @@
 
 ### autosize
 
-This is a property of [AutosizeManager](AutosizeManager.md).
+This is a property of [AutosizeManager](AutosizeManager).
 
 This property helps you to manipulate the ratio or deactivate the autosize-functionality.
 
@@ -10,7 +10,7 @@ This property helps you to manipulate the ratio or deactivate the autosize-funct
 
 ### config
 
-This is a property of [ConfigurationManager](ConfigurationManager.md).
+This is a property of [ConfigurationManager](ConfigurationManager).
 
 This property is used to configure the different player-classes.
 
