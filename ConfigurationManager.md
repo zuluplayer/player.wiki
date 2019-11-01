@@ -38,7 +38,7 @@ Follow this easy steps:
 3. choose the player you want to implement
 4. copy the url to your "Cloud-Hosted Player Library"
 
-![jwplayer-player-library.jpg](https://raw.githubusercontent.com/codeecke/generic-player/master/docs/images/jwplayer-player-library.jpg)
+![jwplayer-player-library.jpg](img/jwplayer-player-library.jpg)
 
 
 ```
