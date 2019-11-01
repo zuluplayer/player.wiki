@@ -14,12 +14,9 @@ This property allows you to activate and customize the consent-manager.
 ```
 
 ```javascript
-const videoTag = document.qetElementById('player'),
-      player = new GenericPlayer(videoTag);
-
-player.config.consent.enabled = true;
-player.config.consent.info = 'Here you can define a new content.';
-player.config.consent.accept = 'Here you can define the label for the accept-button';
+GenericPlayer.config.consent.enabled = true;
+GenericPlayer.config.consent.info = 'Here you can define a new content.';
+GenericPlayer.config.consent.accept = 'Here you can define the label for the accept-button';
 ```
 
 ### jwplayer.player
@@ -29,10 +26,7 @@ The value helps you to define your "Cloud-Hosted Player Library".
 #### example
 
 ``` javascript
-const videoTag = document.qetElementById('player'),
-      player = new GenericPlayer(videoTag);
-
-player.config.jwplayer.player = 'https://cdn.jwplayer.com/libraries/rs1pWqGT.js';
+GenericPlayer.config.jwplayer.player = 'https://cdn.jwplayer.com/libraries/rs1pWqGT.js';
 ```
 
 #### Where can I find this value?
