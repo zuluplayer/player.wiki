@@ -1,4 +1,8 @@
-_**ATTENTION:** This documentation is a preview for the future-version ([v1.0.0](https://github.com/codeecke/generic-player/tree/release/1.0.0)). This version will coming soon. [Here](https://github.com/codeecke/generic-player/blob/master/docs/index.md) you can find the documentation for the current-version and [here](https://github.com/codeecke/generic-player/projects/1) you can follow the current state of development for v1.0.0._
-
-1. [How to use](GenericPlayer)
+1. How use
+    1. [How to implement Youtube](How-to-implement-Youtube)
+    2. [How to implement Vimeo](How-to-implement-Vimeo)
+    3. [How to implement JW Player](How-to-implement-JWPlayer)
+    4. [How to implement Dailymotion](How-to-implement-dailymotion)
+    5. [How to implement HTML5 VideoPlayer](How-to-implement-HTML5-VideoPlayer)
+1. [API-Documentation](GenericPlayer)
 2. [How to implement your own player](How-to-implement-your-own-player)

@@ -1,3 +1,27 @@
+[[toc]]
+
+## Index
+* [properties](#properties)
+    * [autosize](#autosize)
+    * [config](#config)
+* [methods](#methods)
+    * [play()](#play)
+    * [pause()](#pause)
+    * [stop()](#stop)
+    * [mute()](#mute)
+    * [unmute()](#unmute)
+    * [getCurrentTime()](#getcurrenttime)
+    * [setCurrentTime(seconds)](#setcurrenttimeseconds)
+    * [addEventListener(eventName, callback)](#addeventlistenereventname-callback)
+    * [enterFullscreen()](#enterfullscreen)
+    * [exitFullscreen()](#exitfullscreen)
+* [events](#events)
+    * [ready](#ready)
+    * [play](#play)
+    * [pause](#pause)
+    * [stop](#stop)
+    * [ended](#ended)
+
 ## properties
 
 ### autosize
@@ -25,6 +49,12 @@ This property is used to configure the different player-classes.
 
 Creates a GenericPlayer-Instance with a valid element. The GenericPlayer try to find out, which player you want to import and replace the given element with this player. When the class couldn't find a player, it will ignore your tasks.
 
+
+#### parameters
+
+| name         | type        | description                                                         |
+| ------------ | ----------- | ------------------------------------------------------------------- |
+| element      | HTMLElement | Defines the element to parse. In current version can be interpreted |
 
 
 ### play()
@@ -124,3 +154,66 @@ const videoTag = document.qetElementById('player'),
 
 // Set the playback position to 30s after click on a button
 button.addEventListener('click', player.setCurrentTime(30));
+````
+
+
+
+### addEventListener(eventName, callback)
+
+```javascript
+const videoTag = document.qetElementById('player'),
+      player = new GenericPlayer(videoTag);
+
+player.addEventListener('play', () => console.log('player is playing));
+```
+
+#### parameters
+
+| name      | type     | description                      |
+| --------- | -------- | -------------------------------- |
+| eventName | string   | see [events](#events)            |
+| callback  | function | what happens when event is fired |
+
+
+
+### enterFullscreen()
+
+Open the video in fullscreen..
+
+
+
+### exitFullscreen()
+
+Close the fullscreen to normal content-element.
+
+
+
+## events
+
+### ready
+
+Is fired when the player is ready to use.
+
+
+
+### play
+
+Is fired when the player is playing a video.
+
+
+
+### pause
+
+Is fired when the player is paused.
+
+
+
+### stop
+
+Is fired when the player stopped.
+
+
+
+### ended
+
+is fired then the player the playback is ended.

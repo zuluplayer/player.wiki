@@ -31,14 +31,7 @@ GenericPlayer.config.jwplayer.player = 'https://cdn.jwplayer.com/libraries/rs1pW
 
 #### Where can I find this value?
 
-Follow this easy steps:
-
-1. login to you JW-Player user-interface
-2. click to "Player" in the navigation
-3. choose the player you want to implement
-4. copy the url to your "Cloud-Hosted Player Library"
-
-![jwplayer-player-library.jpg](img/jwplayer-player-library.jpg)
+Follow [this instructions](How-to-implement-JWPlayer#where-can-i-find-the-url-for-customize-my-player-configuration) to find this value
 
 
 ```
