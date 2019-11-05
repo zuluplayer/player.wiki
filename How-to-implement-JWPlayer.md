@@ -14,7 +14,7 @@
 ## JavaScript
 ```Javascript
 // optional player-configuration
-GenericPlayer.config.jwplayer.player = 'https://cdn.jwplayer.com/libraries/rs1pWqGT.js';
+GenericPlayer.config.jwPlayer.playerScriptUrl = 'https://cdn.jwplayer.com/libraries/rs1pWqGT.js';
 
 // playlist
 const 
