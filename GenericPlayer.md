@@ -135,7 +135,7 @@ const videoTag = document.qetElementById('player'),
       player = new GenericPlayer(videoTag);
 
 setInterval(() => {
-  player.getCurrentTime(time => {
+  player.getCurrentTime().then(time => {
     position.innerHtml = time.toString()
   })
 }, 500);
