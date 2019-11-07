@@ -10,7 +10,7 @@ This property allows you to activate and customize the consent-manager.
 
 #### example
 ```scss
-@import "~@codeecke/generic-player/src/scss/ConsentManager";
+@import "~@codeecke/generic-player/dist/scss/ConsentManager";
 ```
 
 ```javascript
